@@ -1,4 +1,3 @@
-Welcome to the BonneMaman wiki!
 
 ## **Rating**
 All entries will be judged by other participants of the jam, so that includes you (hopefully)!
