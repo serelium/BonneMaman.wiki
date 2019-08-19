@@ -1,6 +1,6 @@
 Welcome to the BonneMaman wiki!
 
-**Rating**
+## **Rating**
 All entries will be judged by other participants of the jam, so that includes you (hopefully)!
 
 The categories the games are rated in are:
@@ -12,7 +12,7 @@ The categories the games are rated in are:
 - Graphics
 - Audio
 
-**Rules**
+## **Rules**
 Like with most events, there are also some rules you have to follow during the jam.
 
 - No NSFW games.
