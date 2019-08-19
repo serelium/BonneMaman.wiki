@@ -1,3 +1,7 @@
+## Important Resources
+- [BonneMaman Team drive](https://drive.google.com/drive/u/0/folders/1AxAEYMTY_aXMQjnohmTx6wiumGUdAWwl)
+- [BonneMaman Crowdforge Team Link](https://crowdforge.io/jams/cgj/teams/4214/dashboard)
+
 
 ## **Rating**
 All entries will be judged by other participants of the jam, so that includes you (hopefully)!
@@ -21,4 +25,3 @@ Like with most events, there are also some rules you have to follow during the j
 - All game engines and frameworks are allowed.
 - Generators are allowed, as long as you have some control over the output.
 
-[BonneMaman Crowdforge Team Link](https://crowdforge.io/jams/cgj/teams/4214/dashboard)
