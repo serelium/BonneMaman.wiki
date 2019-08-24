@@ -15,3 +15,6 @@ You go from the first room to the 2nd one and go back and forth
 
 - [Portal Video](https://www.youtube.com/watch?v=cuQao3hEKfs&t=60s)
 - [Crack in the Slab](https://www.youtube.com/watch?v=dBsmaSJhUsc)
+
+Roles: 
+Eman is Game Designer. MainScene. 
