@@ -7,7 +7,7 @@ Shifting world. Where as the player solves puzzles correctly, the world remains 
 ## Puzzles:
 - Locked movement with a moving corridor. 
 - Keys change color under a true light
-- [Portal Video](https://www.youtube.com/watch?v=cuQao3hEKfs&t=60s)
+- [Portal Video](https://www.youtube.com/watch?v=cuQao3hEKfs&t=60s) It seems that you are entering into another room through the portal, though actually you are still physically in the same room, just that your visuals make you think you are walking around in another room. The player will need to figure out and remember the position of a box in the first room while only having visuals of the second room.
 - [Crack in the Slab](https://www.youtube.com/watch?v=dBsmaSJhUsc)
 - Using [Crack in the Slab] concept have a camera that see the past/present/future depending
 on the currently selected switch (when you hold the camera you can see on the screen the currently selected timeline). When you take a picture you are warped to the selected dimension.
