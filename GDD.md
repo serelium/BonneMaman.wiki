@@ -7,12 +7,13 @@ Shifting world. Where as the player solves puzzles correctly, the world remains 
 ## Puzzles:
 - Locked movement with a moving corridor. 
 - Keys change color under a true light
+- [Portal Video](https://www.youtube.com/watch?v=cuQao3hEKfs&t=60s)
+- [Crack in the Slab](https://www.youtube.com/watch?v=dBsmaSJhUsc)
 
 ## Finished means:
 Two rooms where one affects the other. 
 
-
-- [Portal Video](https://www.youtube.com/watch?v=cuQao3hEKfs&t=60s)
-- [Crack in the Slab](https://www.youtube.com/watch?v=dBsmaSJhUsc)
+## Art style
+Thematically  
 
 
