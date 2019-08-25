@@ -9,6 +9,10 @@ Shifting world. Where as the player solves puzzles correctly, the world remains 
 - Keys change color under a true light
 - [Portal Video](https://www.youtube.com/watch?v=cuQao3hEKfs&t=60s)
 - [Crack in the Slab](https://www.youtube.com/watch?v=dBsmaSJhUsc)
+- Using [Crack in the Slab] concept have a camera that see the past/present/future depending
+on the currently selected switch. When you take a picture you are warped to the selected dimension.
+This is one way the game could "lie" to players about clues. For ex: the game could indicate that an object
+needed to advance is in the room but is not. The object would be "hidden" in the other dimensions and would technically be in the room (partial lie).
 
 ## Finished means:
 Two rooms where one affects the other. Several loops back and forth between rooms for puzzle reasons.
