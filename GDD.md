@@ -19,7 +19,7 @@ Two rooms where one affects the other. Several loops back and forth between room
 
 ## Art style
 [img reference Style guide](https://docs.google.com/document/d/1xvUwUnXdohueSmibuj-CmvaNmaNUMAlWx6hgjmW7Gs8/edit)  
-TODO: add color style guide
+[Asset List](https://docs.google.com/document/d/18nhTtdh3zGDX_re3BYNc3pjkzXKkyQ2JgEX6OpVEeYY/edit)
 
 ## SFX
 Audio list:
