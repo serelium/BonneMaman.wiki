@@ -20,14 +20,12 @@ Two rooms where one affects the other. Several loops back and forth between room
 
 ## Art style
 [img reference Style guide](https://docs.google.com/document/d/1xvUwUnXdohueSmibuj-CmvaNmaNUMAlWx6hgjmW7Gs8/edit)  
-[Asset List](https://docs.google.com/document/d/18nhTtdh3zGDX_re3BYNc3pjkzXKkyQ2JgEX6OpVEeYY/edit)
+[Asset & SFX List](https://docs.google.com/document/d/18nhTtdh3zGDX_re3BYNc3pjkzXKkyQ2JgEX6OpVEeYY/edit)
 
 ## Level Layout
 1. Player starts off in a bedroom in a studio apartment. The exit door is the apartment exit, but they can't escape until they've sorted out the _first puzzle._ Once solved, they can open the door to the `corridor` which appears as an apartment hallway. 
 2. First corridor puzzle. The `guard paradox` puzzle guards the door. This must be solved _somehow_ before entering the 2nd room.
 3. 2nd Room is ? .... 
 
-## SFX
-Audio list:
 
 
