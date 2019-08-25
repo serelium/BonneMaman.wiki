@@ -10,7 +10,7 @@ Shifting world. Where as the player solves puzzles correctly, the world remains 
 - [Portal Video](https://www.youtube.com/watch?v=cuQao3hEKfs&t=60s)
 - [Crack in the Slab](https://www.youtube.com/watch?v=dBsmaSJhUsc)
 - Using [Crack in the Slab] concept have a camera that see the past/present/future depending
-on the currently selected switch. When you take a picture you are warped to the selected dimension.
+on the currently selected switch (when you hold the camera you can see on the screen the currently selected timeline). When you take a picture you are warped to the selected dimension.
 This is one way the game could "lie" to players about clues. For ex: the game could indicate that an object
 needed to advance is in the room but is not. The object would be "hidden" in the other dimensions and would technically be in the room (partial lie). This could also be lies about sounds (you here them when you switch to the right dimension).
 
