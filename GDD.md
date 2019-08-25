@@ -11,9 +11,13 @@ Shifting world. Where as the player solves puzzles correctly, the world remains 
 - [Crack in the Slab](https://www.youtube.com/watch?v=dBsmaSJhUsc)
 
 ## Finished means:
-Two rooms where one affects the other. 
+Two rooms where one affects the other. Several loops back and forth between rooms for puzzle reasons.
 
 ## Art style
-Thematically  
+[img reference Style guide](https://docs.google.com/document/d/1xvUwUnXdohueSmibuj-CmvaNmaNUMAlWx6hgjmW7Gs8/edit)  
+TODO: add color style guide
+
+## SFX
+Audio list:
 
 
