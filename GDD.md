@@ -23,9 +23,13 @@ Two rooms where one affects the other. Several loops back and forth between room
 [Asset & SFX List](https://docs.google.com/document/d/18nhTtdh3zGDX_re3BYNc3pjkzXKkyQ2JgEX6OpVEeYY/edit)
 
 ## Level Layout
-1. Player starts off in a bedroom in a studio apartment. The exit door is the apartment exit, but they can't escape until they've sorted out the _first puzzle._ Once solved, they can open the door to the `corridor` which appears as an apartment hallway. 
-2. First corridor puzzle. The `guard paradox` puzzle guards the door. This must be solved _somehow_ before entering the 2nd room. The rules are clear: there are two doors. One leads to the castle, the other, to certain death (DANCE HALL HORN). You may ask one question – to one guard – to help you decipher which door is the correct one. Sounds simple enough, but there’s a catch: one guard always lies, and one always tells the truth.
-3. 2nd Room is an atrium 
+1. Player starts off in a bedroom in a studio apartment. The exit door is the apartment exit, but they can't escape until they've sorted out the _first puzzle._ Once solved, they can open the door to 
+2. the `corridor` which appears as an apartment hallway. First corridor puzzle. The `guard paradox` puzzle guards the door. This must be solved _somehow_ before entering the 2nd room. The rules are clear: there are two doors. One leads to the castle, the other, to certain death (DANCE HALL HORN). You may ask one question – to one guard – to help you decipher which door is the correct one. Sounds simple enough, but there’s a catch: one guard always lies, and one always tells the truth.
+3. 2nd Room is an atrium. Here you find the camera. Solve the camera puzzle. The door is revealed to be one of those doors that you go from one train car to another. Like in between the cars. When you enter it, you enter the next section which is...
+4. The subway car corridor (AKA: corridor 2) -> Get to the end of it and the door leads you to....
+5. Back to the first room which is now... the subway platform. Solve this puzzle and go back out the corridor which is...
+6. Stair ascension and leads you to...
+7. Your bedroom again but... in either the past, or future. Depending on your `choices`. (but for the sake of MVP, just one or the other)
 
 
 
