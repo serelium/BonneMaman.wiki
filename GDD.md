@@ -31,5 +31,5 @@ Two rooms where one affects the other. Several loops back and forth between room
 6. Stair ascension and leads you to...
 7. Your bedroom again but... in either the past, or future. Depending on your `choices`. (but for the sake of MVP, just one or the other)
 
-
+[Layout Img Ref](https://drive.google.com/open?id=1J22D3-SIrY69tQlQt7dskSuq7QRJsp7D)
 
