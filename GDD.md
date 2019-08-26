@@ -24,8 +24,8 @@ Two rooms where one affects the other. Several loops back and forth between room
 
 ## Level Layout
 1. Player starts off in a bedroom in a studio apartment. The exit door is the apartment exit, but they can't escape until they've sorted out the _first puzzle._ Once solved, they can open the door to the `corridor` which appears as an apartment hallway. 
-2. First corridor puzzle. The `guard paradox` puzzle guards the door. This must be solved _somehow_ before entering the 2nd room.
-3. 2nd Room is ? .... 
+2. First corridor puzzle. The `guard paradox` puzzle guards the door. This must be solved _somehow_ before entering the 2nd room. The rules are clear: there are two doors. One leads to the castle, the other, to certain death (DANCE HALL HORN). You may ask one question – to one guard – to help you decipher which door is the correct one. Sounds simple enough, but there’s a catch: one guard always lies, and one always tells the truth.
+3. 2nd Room is an atrium 
 
 
 
