@@ -31,5 +31,13 @@ Two rooms where one affects the other. Several loops back and forth between room
 6. Stair ascension and leads you to...
 7. Your bedroom again but... in either the past, or future. Depending on your `choices`. (but for the sake of MVP, just one or the other)
 
+## CGJ Build
+1. Player starts off in a bedroom in a studio apartment. The exit door is the apartment exit, but they can't escape until they've sorted out the key_light_puzzle. Once solved, they can open the door to 
+2. the `corridor` which appears as an apartment hallway. First corridor puzzle - the moving walls. Solve to end up in...
+3. the 2nd Room: the atrium. Here you find the camera. Solve the time_camera_labyrinth puzzle. The door is revealed once you obtain the future lense at the end. Use the future lense to reveal the door to...
+4. The subway car corridor (AKA: corridor 2) -> Get to the end of it and the door leads you to....
+5. Back to the first room which is your apartment.
+
+
 [Layout Img Ref](https://drive.google.com/open?id=1J22D3-SIrY69tQlQt7dskSuq7QRJsp7D)
 
