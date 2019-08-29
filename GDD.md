@@ -2,7 +2,8 @@
 First person puzzle game. Similar to an escape the room. Player goes from the first room to the 2nd one and go back and forth 
 
 ## Hooks:
-Shifting world. Where as the player solves puzzles correctly, the world remains shiftless. Incorrect puzzles shift the world to a darker state. 
+~Shifting world. Where as the player solves puzzles correctly, the world remains shiftless. Incorrect puzzles shift the world to a darker state.~ 
+Player navigates three dimensions; past, present, and future; in order to solve challenges.
 
 ## Puzzles:
 - Locked movement with a moving corridor. 
@@ -38,6 +39,14 @@ Two rooms where one affects the other. Several loops back and forth between room
 4. The subway car corridor (AKA: corridor 2) -> Get to the end of it and the door leads you to....
 5. Back to the first room which is your apartment.
 
+## Contributing to the project
+- Seek the help of your teammates whenever possible. 
+
+### Ticketiquette
+- Document as much of the work you've done as you can in the form of GitHub issue ticket
+- Label your tickets accurately. 
+- If you're using the ticket as a todo, make sure the description is a _next action_ step
+- Do your best to define what "done" means in the ticket so that the ticket can be closed
 
 [Layout Img Ref](https://drive.google.com/open?id=1J22D3-SIrY69tQlQt7dskSuq7QRJsp7D)
 
