@@ -41,11 +41,12 @@ Two rooms where one affects the other. Several loops back and forth between room
 
 ## Contributing to the project
 - Seek the help of your teammates whenever possible. 
+- Explore any open tickets and assign yourself anything you feel comfortable taking on that is unassigned
 
 ### Ticketiquette
 - Document as much of the work you've done as you can in the form of GitHub issue ticket
 - Label your tickets accurately. 
-- If you're using the ticket as a todo, make sure the description is a _next action_ step
+- If you're using the ticket as a Todo, make sure the title is a _next action_ step.
 - Do your best to define what "done" means in the ticket so that the ticket can be closed
 
 [Layout Img Ref](https://drive.google.com/open?id=1J22D3-SIrY69tQlQt7dskSuq7QRJsp7D)
