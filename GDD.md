@@ -69,3 +69,5 @@ Two rooms where one affects the other. Several loops back and forth between room
 
 [Layout Img Ref](https://drive.google.com/open?id=1J22D3-SIrY69tQlQt7dskSuq7QRJsp7D)
 
+### New ideas
+- Metroidvania for the camera: As you play the game the camera gets more and more abilities.
