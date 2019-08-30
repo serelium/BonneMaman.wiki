@@ -15,7 +15,7 @@ on the currently selected switch (when you hold the camera you can see on the sc
 This is one way the game could "lie" to players about clues. For ex: the game could indicate that an object
 needed to advance is in the room but is not. The object would be "hidden" in the other dimensions and would technically be in the room (partial lie). This could also be lies about sounds (you here them when you switch to the right dimension).
 - One of the rooms is a subway platform and the corridor becomes subway ride. (will flesh out more later)
--btw i got an interesting idea
+- Btw I got an interesting idea
 For the future of the game
 That would make the game creepier
 And much richer
