@@ -15,6 +15,24 @@ on the currently selected switch (when you hold the camera you can see on the sc
 This is one way the game could "lie" to players about clues. For ex: the game could indicate that an object
 needed to advance is in the room but is not. The object would be "hidden" in the other dimensions and would technically be in the room (partial lie). This could also be lies about sounds (you here them when you switch to the right dimension).
 - One of the rooms is a subway platform and the corridor becomes subway ride. (will flesh out more later)
+-btw i got an interesting idea
+For the future of the game
+That would make the game creepier
+And much richer
+Is to have it so that, when you use your camera and switch to the past, you can hear footsteps folowing you
+And when you look in the past, on some of the walls
+You can see messages written in red
+And you can find notes and letters
+That can make it seem like someone was there
+And you eventually sometimes find dropped things
+when you go in the future
+or past
+And also, when you open the fridge or a cabinet, a cat can come out and dash off, and when the player follows it, it reaches a small maze/room hwere is dashes off and quickly hides.
+But before the plauyer enters, he sees a note on the floor, and it says like, milo the key bearer
+And so you have to try and touch the cat, so that the cat drops the key
+And find it
+But then, when a player is able to touch the cat, then cat drops the key and disappears
+
 
 ## Finished means:
 Two rooms where one affects the other. Several loops back and forth between rooms for puzzle reasons.
