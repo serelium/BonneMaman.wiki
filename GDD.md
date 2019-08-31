@@ -42,24 +42,13 @@ Two rooms where one affects the other. Several loops back and forth between room
 [Asset & SFX List](https://docs.google.com/document/d/18nhTtdh3zGDX_re3BYNc3pjkzXKkyQ2JgEX6OpVEeYY/edit)
 
 ## Demo Flow
-1. Player starts off in a bedroom in a studio apartment. No time camera yet. The exit door is the apartment exit, but they can't escape until they've sorted out the _first puzzle._ Once solved, they can open the door to 
-2. there's a package outside your door. Then the `corridor` which appears as an apartment hallway. First corridor puzzle. The `guard paradox` puzzle guards the door. This must be solved _somehow_ before entering the 2nd room. The rules are clear: there are two doors. One leads to the castle, the other, to certain death (DANCE HALL HORN). You may ask one question – to one guard – to help you decipher which door is the correct one. Sounds simple enough, but there’s a catch: one guard always lies, and one always tells the truth.
-3. 2nd Room is an ~atrium~ _labyrinth_. Here you find the first lens. Solve the camera puzzle. The door is revealed to be one of those doors that you go from one heavy train car door. When you enter it, you enter the next section which is...
+1. Player starts off in a bedroom in a studio apartment. The exit door is the apartment exit, but they can't escape until they've sorted out the _first puzzle._ Once solved, they can open the door to 
+2. the `corridor` which appears as an apartment hallway. First corridor puzzle. The `guard paradox` puzzle guards the door. This must be solved _somehow_ before entering the 2nd room. The rules are clear: there are two doors. One leads to the castle, the other, to certain death (DANCE HALL HORN). You may ask one question – to one guard – to help you decipher which door is the correct one. Sounds simple enough, but there’s a catch: one guard always lies, and one always tells the truth.
+3. 2nd Room is an atrium. Here you find the camera. Solve the camera puzzle. The door is revealed to be one of those doors that you go from one train car to another. Like in between the cars. When you enter it, you enter the next section which is...
 4. The subway car corridor (AKA: corridor 2) -> Get to the end of it and the door leads you to....
-5. Back to the first room which is now... the subway platform. Solve this _puzzle_ and go back out the corridor which is...
+5. Back to the first room which is now... the subway platform. Solve this puzzle and go back out the corridor which is...
 6. Stair ascension and leads you to...
 7. Your bedroom again but... in either the past, or future. Depending on your `choices`. (but for the sake of MVP, just one or the other)
-
-## Demo Gameplay
-1. You leave your room. 
-2. Outside your door there is a package. The package is the camera
-3. Corridor... 
-4. inside the next room, you find the first lens. 
-
-## Demo Aesthetic 
-1-2-3 you're inside of an apt building. 
-4-5 are subway rooms
-6-7 lead you back to the beginning.
 
 ## CGJ Build
 1. Player starts off in a bedroom in a studio apartment. The exit door is the apartment exit, but they can't escape until they've sorted out the key_light_puzzle. Once solved, they can open the door to 
@@ -72,11 +61,6 @@ Two rooms where one affects the other. Several loops back and forth between room
 - Seek the help of your teammates whenever possible. 
 - Explore any open tickets and assign yourself anything you feel comfortable taking on that is unassigned
 
-### Ticketiquette
-- Document as much of the work you've done as you can in the form of GitHub issue ticket
-- Label your tickets accurately. 
-- If you're using the ticket as a Todo, make sure the title is a _next action_ step.
-- Do your best to define what "done" means in the ticket so that the ticket can be closed
 
 [Layout Img Ref](https://drive.google.com/open?id=1J22D3-SIrY69tQlQt7dskSuq7QRJsp7D)
 
