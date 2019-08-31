@@ -1,5 +1,5 @@
 ## Welcome to the BonneMaman wiki!
-Please read on and be sure to put to practice any onboarding techniques. 
+Please read on and be sure to put to practice any onboarding techniques listed below. 
 
 - [ ] Make a ticket!
 - [ ] Pre-work labeling
