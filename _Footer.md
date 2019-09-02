@@ -1,2 +1,2 @@
-## _External Link_
+## External Link
 - 🍓[BonneMaman Team drive](https://drive.google.com/drive/u/0/folders/1AxAEYMTY_aXMQjnohmTx6wiumGUdAWwl)
