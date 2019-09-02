@@ -15,11 +15,11 @@ When building an interactable script the following must be included to ensure ha
 
 
 
-| Interactable.cs      | Methods                      | What it does |
-|----------------------|------------------------------|--------------|
-| public void          | Highlight()                  |              |
-| public void          | Unhighlight()                |              |
-| public abstract void | Interact (Player interactor) | *required    |
+| Interactable.cs      | Methods                       | What it does |
+|----------------------|-------------------------------|--------------|
+| public void          | `Highlight()`                 |              |
+| public void          | `Unhighlight()`               |              |
+| public abstract void | `Interact (Player interactor)`| *required    |
 
 Here's a [link to the generator](https://www.tablesgenerator.com/markdown_tables) I used to make this table.
 
