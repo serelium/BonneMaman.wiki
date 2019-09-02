@@ -41,6 +41,17 @@ Two rooms where one affects the other. Several loops back and forth between room
 [img reference Style guide](https://docs.google.com/document/d/1xvUwUnXdohueSmibuj-CmvaNmaNUMAlWx6hgjmW7Gs8/edit)  
 [Asset & SFX List](https://docs.google.com/document/d/18nhTtdh3zGDX_re3BYNc3pjkzXKkyQ2JgEX6OpVEeYY/edit)
 
+## Scope for Gold
+Game Length
+- 2-3 hours 
+
+## Feature(s)
+- The time camera is the main mechanic (like the portal gun)
+- The keys can work with the camera and the light
+
+## Aesthetic
+- Modern 
+ 
 ## Demo Flow
 1. Player starts off in a bedroom in a studio apartment. The exit door is the apartment exit, but they can't escape until they've sorted out the _first puzzle._ Once solved, they can open the door to 
 2. the `corridor` which appears as an apartment hallway. First corridor puzzle. The `guard paradox` puzzle guards the door. This must be solved _somehow_ before entering the 2nd room. The rules are clear: there are two doors. One leads to the castle, the other, to certain death (DANCE HALL HORN). You may ask one question – to one guard – to help you decipher which door is the correct one. Sounds simple enough, but there’s a catch: one guard always lies, and one always tells the truth.
