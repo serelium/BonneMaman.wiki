@@ -15,7 +15,7 @@ When building an interactable script the following must be included to ensure ha
 
 
 
-| Interactable.cs      | Methods                       | What it does |
+| Accessor             | Methods                       | What it does |
 |----------------------|-------------------------------|--------------|
 | public void          | `Highlight()`                 |              |
 | public void          | `Unhighlight()`               |              |
