@@ -35,7 +35,33 @@ Participate in as many tickets as possible! Jump into a teammates ticket and tel
 
 
 ### Labeling
-Labels are broken down into three distinct categories: Type, Status, and Priority. 
+[Labels](https://github.com/serelium/BonneMaman/labels) are broken down into three distinct categories: Type, Status, and Priority. 
+
+#### Type:
+_This describes the type of ticket this is and what will be detailed within the ticket._
+- **Bug**: Something is not working. A fix may be required.
+- **Enhancement**: A new feature or design request.
+- **Maintenance**: Adjusting something that already exists in an effort to improve upon it.
+- **Question**: I'd like to know something...
+- **(ノಠ益ಠ)ノ彡┻━┻**: table flip
+
+#### Status:
+_The current state of the issue. This can change throughout the process of an issue's life cycle and should! For instance if a ticket has been **accepted**, but is now **in progress**, it helps the rest of the team to know it is being worked on._
+- **Abandoned**: Will no longer be worked on.
+- **Accepted**: I'll take this on and get to it ASAP. 
+- **Available**: This ticket can be picked up by whoever wants it.
+- **Blocked**: There is some prerequisite to continuing work on or closing this ticket.
+- **Complete**: Verified fix/response/test result. This ticket can be closed.
+- **In Progress**: This is the thing I am currently working on. (try to only have one of these at a time)
+- **Pending**: Some research is required in order to continue work on this issue.
+- **Review Needed**: I've committed a fix that needs testing and verification. 
 
 #### Priority:
-Priority labels can be either Low, Medium, High or Critical. 
+_Priority labels can be either Low, Medium, High or Critical depending on who is affected, if there is a deadline, and how difficult it may be to resolve the issue._
+- Low: This work doesn't affect anyone; has no deadline; and will be easy to implement or resolve.
+- Medium: This work might affect one other person; is far from due; I know exactly how to find a solution.
+- High: This work affects multiple people; is due soon; May require some research to find a solution.
+- Critical: Game breaking. This affects everyone including users; is due imminently; I have no idea where to begin looking for a solution and may need help.
+
+
+
