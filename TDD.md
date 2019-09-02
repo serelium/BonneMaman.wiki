@@ -23,7 +23,6 @@ When building an interactable script the following must be included to ensure ha
 
 Here's a [link to the generator](https://www.tablesgenerator.com/markdown_tables) I used to make this table.
 
-### Framework assets and how to use them
-
 ### Making prefabs work
 - [ ] How does the Time Camera work?
+- [ ] Time Camera requisites
