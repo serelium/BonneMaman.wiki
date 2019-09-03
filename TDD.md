@@ -14,7 +14,6 @@ When building an interactable script the following must be included to ensure ha
 `public override void Interact(Player interactor)  { ... } `
 
 
-
 | Accessor             | Methods                       | What it does |
 |----------------------|-------------------------------|--------------|
 | public void          | `Highlight()`                 |              |
