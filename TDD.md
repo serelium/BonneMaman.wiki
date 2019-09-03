@@ -11,13 +11,7 @@
     - `Capital` 
 - `PascalCase()` for all methods
 
-## Signing your code
-````
-/*
- Author: Your Name
- Created: Look up your IDE's time stamp tool. I will probably offer up some links to several
-*/
-````
+
 ## Signing comments
 ````
 //? E: Here are my two cents in your code!
