@@ -1,5 +1,5 @@
-# The start of our TDD
-## Technical Design Document
+# The start of our TDD: Technical Design Document
+
 
 ### Universal Coding Conventions
 - `private` member variables with one or multiple words
