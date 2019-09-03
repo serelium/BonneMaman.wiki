@@ -36,4 +36,4 @@ When building an interactable script the following must be included to ensure ha
 
 
 ### Resources to help make this a better document:
-[Markdown table generator](https://www.tablesgenerator.com/markdown_tables) I used to make this table.
+- [Markdown table generator](https://www.tablesgenerator.com/markdown_tables) I used to make this table.
