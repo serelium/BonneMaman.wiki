@@ -50,7 +50,7 @@ When building an interactable script the following must be included to ensure ha
 ### Other topics that need coverage
 - [ ] How does the Time Camera work?
 - [ ] Time Camera requisites
-
+- [ ] Should we all use 1 IDE? (E: I have a preference)
 
 ### Resources to help make this a better document:
 - [Markdown table generator](https://www.tablesgenerator.com/markdown_tables) I used to make this table.
