@@ -5,7 +5,7 @@
 - `private` member variables with one or multiple words
     - `_underscoreCamelCase` 
     - `_Capital` 
-- `[SerializeField]` class for private members that you need to access in the inspector
+- `[SerializeField]` class for private members that you need to make visible in the inspector
 - `public` member variables with one or multiple words
     - `camelCase`  
     - `Capital` 
