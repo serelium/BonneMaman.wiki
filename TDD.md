@@ -2,16 +2,33 @@
 ## Technical Design Document
 
 ### Universal Coding Conventions
-- private member variables
-    - if > one word then `_underscoreCamelCase`
-    - else `_Capital` case
-- private members that you need to access in the inspector should have the `[SerializeField]` class
-- public member variables  
-    - if > 1 word then `camelCase` 
-    - else `Capital` case.
-- All methods should be `PascalCase()` whether they have parameters or not.
+- `private` member variables with one or multiple words
+    - `_underscoreCamelCase` 
+    - `_Capital` 
+- `[SerializeField]` class for private members that you need to access in the inspector
+- `public` member variables with one or multiple words
+    - `camelCase`  
+    - `Capital` 
+- `PascalCase()` for all methods
 
+## Signing your code
+````
+/*
+ Author: Your Name
+ Created: Look up your IDE's time stamp tool. I will probably offer up some links to several
+*/
+````
+## Signing comments
+````
+//? E: Here are my two cents in your code!
+{ some code }
 
+//? S: Well here's another thing that can help!
+{ yet more code }
+
+//? M: The solution I came up with is...
+````
+_E: I use a [vscode extension](https://marketplace.visualstudio.com/items?itemName=aaron-bond.better-comments) which will turn any comment that follows `//? ` into blue text._
 
 ## Inheriting and polymorphism specifics 
 ### How to Make an Interactable object
