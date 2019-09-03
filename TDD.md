@@ -46,6 +46,7 @@ When building an interactable script the following must be included to ensure ha
 - [ ] Time Camera requisites
 - [ ] Should we all use 1 IDE? (E: I have a preference)
 - [ ] TDD best practices and formatting
+- [ ] Player.cs breakdown
 
 ### Resources to help make this a better document:
 - [Markdown table generator](https://www.tablesgenerator.com/markdown_tables) I used to make the table above.
