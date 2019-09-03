@@ -45,7 +45,7 @@ _This describes the type of ticket this is and what will be detailed within the 
 - **(ノಠ益ಠ)ノ彡┻━┻**: table flip
 
 ### Status:
-_The current state of the issue. This can change throughout the process of an issue's life cycle and should! For instance if a ticket has been **accepted**, but is now **in progress**, it helps the rest of the team to know it is being worked on._
+_The current state of the issue. This can change throughout the process of an issue's life cycle and should! For instance if a ticket has been **accepted**, but is now **in progress**, correct labeling will help the rest of the team to know that it is being worked on._
 - **Abandoned**: Will no longer be worked on.
 - **Accepted**: I'll take this on and get to it ASAP. 
 - **Available**: This ticket can be picked up by whoever wants it.
