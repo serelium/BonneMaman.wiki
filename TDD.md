@@ -2,8 +2,15 @@
 ## Technical Design Document
 
 ### Universal Coding Conventions
-- private member variables `_underscoreCamelCase`
-- public member variables  if ( > 1 word) `camelCase` else `Capital` case.
+- private member variables
+    - if > one word then `_underscoreCamelCase`
+    - else `_Capital` case
+- private members that you need to access in the inspector should have the `[SerializeField]` class
+- public member variables  
+    - if > 1 word then `camelCase` 
+    - else `Capital` case.
+- All methods should be `PascalCase()` whether they have parameters or not.
+
 
 
 ### Inheriting and polymorphism specifics 
