@@ -13,8 +13,8 @@
 
 
 
-### Inheriting and polymorphism specifics 
-#### 1. Interactable.cs
+## Inheriting and polymorphism specifics 
+### How to Make an Interactable object
 When building an interactable script the following must be included to ensure happy and successful compiling.
 1. Include member variable `Player interactor;`
 2. Override the Interact method and pass in the aforementioned member variable as the parameter
@@ -28,8 +28,12 @@ When building an interactable script the following must be included to ensure ha
 | public abstract void | `Interact (Player interactor)`| *required    |
 |                      |                |              |
 
-Here's a [link to the generator](https://www.tablesgenerator.com/markdown_tables) I used to make this table.
 
-### Making prefabs work
+
+### Other topics that need coverage
 - [ ] How does the Time Camera work?
 - [ ] Time Camera requisites
+
+
+### Resources to help make this a better document:
+[Markdown table generator](https://www.tablesgenerator.com/markdown_tables) I used to make this table.
