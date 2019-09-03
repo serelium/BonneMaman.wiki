@@ -8,14 +8,13 @@ Please read on and be sure to put to practice any onboarding techniques listed b
 - [ ] Close a ticket
 
 ### Make a ticket
-1. Click on the `Issues` tab. 
-![](https://imgur.com/TDwVrtu)
-2. Click the `New Issue` button
+1. Click on the tab called `Issues`. 
+2. Click the button called `New Issue`
 3. Simply fill out the required text fields: Title (descriptive), Body (details)
 4. Be sure to add relevant [labels](https://github.com/serelium/BonneMaman/labels) 
-5. Either assign yourself the ticket, or if you've discussed with a teammate and they have agreed to take on the work, you can assign it to them, or simply leave it unassigned and add the `Status: Available` label onto the ticket.
-6. If you know which `Milestone` this ticket belongs in, you can include the milestone. Similarly, add a `Project` if you know which one it belongs to. Otherwise it's safe to skip this portion.
-7. Finally, click on the `Submit New Issue` button at the bottom of the page. 
+5. Either assign yourself the ticket, or if you've discussed with a teammate and they have agreed to take on the work, you can assign it to them, or simply leave it unassigned and add the label, `Status: Available`.
+6. If you know which sprint you're in or what project this ticket is a part of, you can include it. Otherwise it's safe to skip `Milestone`, & `Project`.
+7. Once everything is filled out, just click `Submit New Issue`.
 
 🎉 Congratulations on becoming a contributor and making your first ticket!  
 🎈  Welcome to the team! 
