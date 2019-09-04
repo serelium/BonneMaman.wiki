@@ -60,7 +60,8 @@ To display the current selected dimension on the camera, the screen uses a simpl
 ### Requisites
 - Have the time camera prefab attached to the player main camera
 - Have 3 cameras attached to the player main camera with each using one of the three layers: Past, Present and Future as a culling mask
--
+- Have the layer of all objects you want to belong to a certain dimension set to the dimension's layer. Ex: past -> set layer of objects to Past
+- Set useTimeCamera to true on the Player component
 
 ## Other topics that need coverage
 - [ ] How does the Time Camera work?
