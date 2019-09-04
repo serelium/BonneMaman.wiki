@@ -57,6 +57,11 @@ The three other cameras used by the time camera are always rendering a specific 
 
 To display the current selected dimension on the camera, the screen uses a simple shader that takes a render texture and displays it. This texture is rendered by the current viewing dimension camera. So when the camera is set to view the past, the target texture of the **past** camera is set to this texture and so the camera screen will display what the past camera is rendering.
 
+### Requisites
+- Have the time camera prefab attached to the player main camera
+- Have 3 cameras attached to the player main camera with each using one of the three layers: Past, Present and Future as a culling mask
+-
+
 ## Other topics that need coverage
 - [ ] How does the Time Camera work?
 - [ ] Time Camera requisites
