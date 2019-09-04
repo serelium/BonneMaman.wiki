@@ -39,7 +39,7 @@ When building an interactable script the following must be included to ensure ha
 | public abstract void | `Interact (Player interactor)`| *required    |
 |                      |                |              |
 
-### The Time Camera
+#The Time Camera
 The time camera is currently the main mechanic of the game. It lets the player view the world in its past/present/future state through on the camera screen and also switch dimensions by taking a picture while viewing a dimension.
 
 ### How does it work?
