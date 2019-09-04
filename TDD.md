@@ -22,7 +22,7 @@
 
 //? M: The solution I came up with is...
 ````
-_E: I use a [vscode extension](https://marketplace.visualstudio.com/items?itemName=aaron-bond.better-comments) which will turn any comment that follows `//? ` into blue text._
+_E: I use a [vscode extension](https://marketplace.visualstudio.com/items?itemName=aaron-bond.better-comments) ([VS2017 version](https://marketplace.visualstudio.com/items?itemName=OmarRwemi.BetterComments)) which will turn any comment that follows `//? ` into blue text._ 
 
 ## Inheriting and polymorphism specifics 
 ### How to Make an Interactable object
