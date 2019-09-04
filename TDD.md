@@ -64,8 +64,8 @@ To display the current selected dimension on the camera, the screen uses a simpl
 - Set ```useTimeCamera``` to true on the Player component
 
 ## Other topics that need coverage
-- [ ] How does the Time Camera work?
-- [ ] Time Camera requisites
+- [x] How does the Time Camera work?
+- [x] Time Camera requisites
 - [ ] Should we all use 1 IDE? (E: I have a preference)
 - [ ] TDD best practices and formatting
 - [ ] Player.cs breakdown
