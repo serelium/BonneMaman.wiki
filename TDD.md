@@ -39,7 +39,23 @@ When building an interactable script the following must be included to ensure ha
 | public abstract void | `Interact (Player interactor)`| *required    |
 |                      |                |              |
 
+### The Time Camera
+The time camera is currently the main mechanic of the game. It lets the player view the world in its past/present/future state through on the camera screen and also switch dimensions by taking a picture while viewing a dimension.
 
+**How does it work?**
+The time camera uses 4 cameras and 3 layers to display the 3 dimensions. The main camera is the camera that the player is currently viewing an controlling, it is always viewing the dimension the play is currently in. So its culling mask changes depending on the dimension the player is in. These are the rules to follow to make the time camera work how it should.
+
+- Every object that is in the **past** dimension has its layer set to the **Past** layer. 
+- Every object that is in the **present** dimension has its layer set to the **Present** layer. 
+- Every object that is in the **future** dimension has its layer set to the **Future** layer.
+
+The three other cameras used by the time camera are always rendering a specific layer:
+
+- The **past** camera only renders the **Past** layer. 
+- The **present** camera only renders the **Present** layer. 
+- The **future** camera only renders the **Future** layer.
+
+To display the current selected dimension on the camera, the screen uses a simple shader that takes a render texture and displays it. This texture is rendered by the current viewing dimension camera. So when the camera is set to view the past, the target texture of the **past** camera is set to this texture and so the camera screen will display what the past camera is rendering.
 
 ### Other topics that need coverage
 - [ ] How does the Time Camera work?
