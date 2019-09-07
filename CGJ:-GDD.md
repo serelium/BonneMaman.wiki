@@ -1,3 +1,5 @@
+# The Design Doc for our Community Game Jam project
+
 ## Gameplay:
 First person puzzle game. Similar to an escape the room. Player goes from the first room to the 2nd one and go back and forth 
 
