@@ -22,5 +22,5 @@ This covers topics that affect engineers such as GitHub tips and best practices 
 ### Inspiration
 Here is where things that inspire and inform your decisions around design are fleshed out and shared with the group. This topic has no restrictions or limitations. If you're inspired by the latest Deadmau5 album, put your thoughts on "paper" and please tell us why! 
 
-## Other things
+## Other things to know
 This process is still a work in progress. Future labeling or how we handle these tickets may be different in the future because YOU decide it should be! So please, do not hesitate to make suggestions or recommendations about this process and participate in it as much as you can. 
