@@ -42,6 +42,7 @@ _This describes the type of ticket this is and what will be detailed within the 
 - **Enhancement**: A new feature or design request.
 - **Maintenance**: Adjusting something that already exists in an effort to improve upon it.
 - **Question**: I'd like to know something...
+- **Research**: Here's a topic I have learned about that may be useful to the team.
 - **(ノಠ益ಠ)ノ彡┻━┻**: table flip
 
 ### Status:
@@ -52,7 +53,6 @@ _The current state of the issue. This can change throughout the process of an is
 - **Blocked**: There is some prerequisite to continuing work on or closing this ticket.
 - **Complete**: Verified fix/response/test result. This ticket can be closed.
 - **In Progress**: This is the thing I am currently working on. (try to only have one of these at a time)
-- **Pending**: Some research is required in order to continue work on this issue.
 - **Review Needed**: I've committed a fix that needs testing and verification. 
 
 ### Priority:
