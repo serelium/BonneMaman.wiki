@@ -2,7 +2,7 @@
 A way for us to share knowledge with the team and present information that we have learned in order to help each other improve, inspire our game, and grow as developers. 
 
 ## How does this work?
-1. Open up a ticket and make sure that the `Project` is `Research Club`
+1. Open up a ticket and make sure that the `Project` is `Research Club`. No milestones are required for research topics. (the milestone is your own)
 2. Label the the ticket with `Type: Research`
 3. If the research is instructional, it helps (but isn't entirely necessary) to title the ticket with the topic covered in your research followed by ":: How To". Otherwise, you can either just title with ":: Research Club"  
 4. Be sure to include any useful links by using the `[link text](http://url.com)` format somewhere in the ticket.
