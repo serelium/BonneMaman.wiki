@@ -11,7 +11,8 @@ A way for us to share knowledge with the team and present information that we ha
 7. Once you've shared the information with the group at a standup or in chat, close the ticket and it will go into the `Presented` column. From there either you or a teammate can move it into its appropriate category column. See below for details.
 
 ## [Research Club Project Page](https://github.com/serelium/BonneMaman/projects/10): Categories
-At the moment the categories are:
+At the moment, the only research topics covered have been inspiration topics, art pipeline guides, and github workflow. However in the future this section will be expanded to cover much more in depth knowledge and guides and the categories will be consolidated to fit this research. In the meantime, here are the categories.
+
 ### Art Pipeline :: How To
 Covers Blender to Unity workflow tips and best practices. Helpful for getting any artist up to speed on creating video game ready assets for our project
 
