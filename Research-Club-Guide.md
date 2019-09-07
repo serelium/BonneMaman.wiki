@@ -10,7 +10,7 @@ A way for us to share knowledge with the team and present information that we ha
 6. Discuss! Bring this ticket up at standup. Or if it's a bigger research topic, such as a new workflow suggestion, reserve some extra time for a talk about your research. We love learning! Especially from each other 😃 
 7. Once you've shared the information with the group at a standup or in chat, close the ticket and it will go into the `Presented` column. From there either you or the PM can move it into its appropriate category column. See below for column details.
 
-## [Research Club Project Page](https://github.com/serelium/BonneMaman/projects/10): Categories
+## [Project Page](https://github.com/serelium/BonneMaman/projects/10): Columns
 At the moment, the only research topics covered have been inspiration topics, art pipeline guides, and github workflow. However in the future this section will be expanded to cover much more in depth knowledge and guides and the categories will be consolidated to fit this research. In the meantime, here are the categories.
 
 ### Art Pipeline :: How To
