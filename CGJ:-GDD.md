@@ -66,7 +66,7 @@ Game Length
 ## CGJ Build `deprecated` :: Review to delete
 ~1. Player starts off in a bedroom in a studio apartment. The exit door is the apartment exit, but they can't escape until they've sorted out the key_light_puzzle. Once solved, they can open the door to~ 
 ~2. the `corridor` which appears as an apartment hallway. First corridor puzzle - the moving walls. Solve to end up in...~
-~3. the 2nd Room: the atrium. Here you find the camera. Solve the time_camera_labyrinth puzzle. The door is revealed once you obtain the future lense at the end. Use the future lense to reveal the door to...~
+~3. the 2nd Room: the atrium. Here you find the camera. Solve the time_camera_labyrinth puzzle. The door is revealed once you obtain the future lens at the end. Use the future lens to reveal the door to...~
 ~4. The subway car corridor (AKA: corridor 2) -> Get to the end of it and the door leads you to....~
 ~5. Back to the first room which is your apartment.~
 
